@@ -22,8 +22,8 @@ async function muatInfaq() {
     const galat = anggota.error || bayar.error || peng.error;
     if (galat) {
         console.error(galat);
-        document.getElementById('infaq-kartu').innerHTML = pesanKosong('Laporan infaq gagal dimuat.');
-        document.getElementById('infaq-tabel').innerHTML = `<tr><td colspan="11">${pesanKosong('Laporan infaq gagal dimuat.')}</td></tr>`;
+        document.getElementById('infaq-kartu').innerHTML = pesanKosong('Laporan iuran gagal dimuat.');
+        document.getElementById('infaq-tabel').innerHTML = `<tr><td colspan="11">${pesanKosong('Laporan iuran gagal dimuat.')}</td></tr>`;
         return;
     }
     infaqData.anggota = anggota.data;

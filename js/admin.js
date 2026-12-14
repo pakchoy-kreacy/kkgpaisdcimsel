@@ -18,7 +18,7 @@ function tgl(iso) {
 
 const JUDUL = {
     dokumentasi: 'Galeri', informasi: 'Informasi', agenda: 'Agenda', presensi: 'Rekap Presensi',
-    perangkat: 'Perangkat Ajar', karya: 'Karya Inovasi', pengurus: 'Pengurus', anggota: 'Anggota', infaq: 'Infaq', aspirasi: 'Masukan',
+    perangkat: 'Perangkat Ajar', karya: 'Karya Inovasi', pengurus: 'Pengurus', anggota: 'Anggota', infaq: 'Iuran', aspirasi: 'Masukan',
     pengaturan: 'Pengaturan', akun: 'Akun'
 };
 let panelAktif = null;
